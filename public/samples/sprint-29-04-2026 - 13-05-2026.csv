@@ -1,0 +1,25 @@
+title,assignee,estimate,status,board,project,sprints,link,completed_at
+PAY-103 - Refund idempotency key,Carla,5,Finalizada,-,Pagamentos,15/04/2026 ate 29/04/2026 | 29/04/2026 ate 13/05/2026,https://example.com/issues/103,04/05/2026
+PAY-104 - Card retry backoff policy,Diego,3,Finalizada,-,Pagamentos,15/04/2026 ate 29/04/2026 | 29/04/2026 ate 13/05/2026,https://example.com/issues/104,02/05/2026
+PLAT-202 - Role permissions audit log,Carla,5,Finalizada,-,Plataforma,15/04/2026 ate 29/04/2026 | 29/04/2026 ate 13/05/2026,https://example.com/issues/202,05/05/2026
+PLAT-203 - [QA] Role permissions matrix,Diego,2,Aberta,Pronto para QA,Plataforma,15/04/2026 ate 29/04/2026 | 29/04/2026 ate 13/05/2026,https://example.com/issues/203,-
+INT-301 - ERP webhook signature check,Carla,5,Aberta,Em Revisão,Integrações,15/04/2026 ate 29/04/2026 | 29/04/2026 ate 13/05/2026,https://example.com/issues/301,-
+INT-302 - [QA] ERP webhook retries,Diego,2,Aberta,Pronto para QA,Integrações,15/04/2026 ate 29/04/2026 | 29/04/2026 ate 13/05/2026,https://example.com/issues/302,-
+INT-305 - Sync dead-letter queue alert,Carla,3,Finalizada,-,Integrações,15/04/2026 ate 29/04/2026 | 29/04/2026 ate 13/05/2026,https://example.com/issues/305,07/05/2026
+REP-403 - Revenue breakdown by channel,Bruno,5,Aberta,Em Revisão,Relatórios,15/04/2026 ate 29/04/2026 | 29/04/2026 ate 13/05/2026,https://example.com/issues/403,-
+REP-404 - Scheduled digest email filter,Carla,3,Finalizada,-,Relatórios,15/04/2026 ate 29/04/2026 | 29/04/2026 ate 13/05/2026,https://example.com/issues/404,03/05/2026
+PAY-106 - Partial refund ledger entry,Ana,5,Finalizada,-,Pagamentos,29/04/2026 ate 13/05/2026,https://example.com/issues/106,08/05/2026
+PAY-107 - [QA] Partial refund ledger,Bruno,2,Aberta,Pronto para QA,Pagamentos,29/04/2026 ate 13/05/2026,https://example.com/issues/107,-
+PAY-108 - Split payout settlement rules,Ana,5,Aberta,Em Revisão,Pagamentos,29/04/2026 ate 13/05/2026,https://example.com/issues/108,-
+PAY-109 - Dispute evidence upload limit,Diego,3,Finalizada,-,Pagamentos,29/04/2026 ate 13/05/2026,https://example.com/issues/109,09/05/2026
+PLAT-206 - Team invite expiration flow,Bruno,3,Finalizada,-,Plataforma,29/04/2026 ate 13/05/2026,https://example.com/issues/206,06/05/2026
+PLAT-207 - API key rotation warning,Ana,2,Finalizada,-,Plataforma,29/04/2026 ate 13/05/2026,https://example.com/issues/207,01/05/2026
+PLAT-208 - Activity timeline pagination,Carla,3,Finalizada,-,Plataforma,29/04/2026 ate 13/05/2026,https://example.com/issues/208,11/05/2026
+PLAT-209 - [QA] Activity timeline search,Diego,2,Finalizada,-,Plataforma,29/04/2026 ate 13/05/2026,https://example.com/issues/209,12/05/2026
+INT-306 - CRM contact sync batching,Bruno,5,Aberta,Deploy,Integrações,29/04/2026 ate 13/05/2026,https://example.com/issues/306,-
+INT-307 - Webhook replay endpoint,Ana,3,Finalizada,-,Integrações,29/04/2026 ate 13/05/2026,https://example.com/issues/307,10/05/2026
+INT-308 - [QA] Webhook replay logs,Carla,2,Finalizada,-,Integrações,29/04/2026 ate 13/05/2026,https://example.com/issues/308,12/05/2026
+REP-406 - Cohort retention table view,Diego,5,Aberta,A Fazer,Relatórios,29/04/2026 ate 13/05/2026,https://example.com/issues/406,-
+REP-407 - PDF invoice batch export,Ana,3,Finalizada,-,Relatórios,29/04/2026 ate 13/05/2026,https://example.com/issues/407,09/05/2026
+REP-408 - Timezone alignment on charts,Bruno,2,Finalizada,-,Relatórios,29/04/2026 ate 13/05/2026,https://example.com/issues/408,04/05/2026
+REP-409 - Custom date range preset,Carla,3,Aberta,Em Revisão,Relatórios,29/04/2026 ate 13/05/2026,https://example.com/issues/409,-

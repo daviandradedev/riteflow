@@ -1,0 +1,21 @@
+title,assignee,estimate,status,board,project,sprints,link,completed_at
+PAY-101 - Checkout Pix fallback flow,Ana,5,Finalizada,-,Pagamentos,15/04/2026 ate 29/04/2026,https://example.com/issues/101,19/04/2026
+PAY-102 - [QA] Checkout Pix fallback,Bruno,2,Finalizada,-,Pagamentos,15/04/2026 ate 29/04/2026,https://example.com/issues/102,22/04/2026
+PAY-103 - Refund idempotency key,Carla,5,Aberta,Em Revisão,Pagamentos,15/04/2026 ate 29/04/2026,https://example.com/issues/103,-
+PAY-104 - Card retry backoff policy,Diego,3,Aberta,Pronto para QA,Pagamentos,15/04/2026 ate 29/04/2026,https://example.com/issues/104,-
+PAY-105 - Invoice receipt email layout,Ana,2,Finalizada,-,Pagamentos,15/04/2026 ate 29/04/2026,https://example.com/issues/105,24/04/2026
+PLAT-201 - SSO session refresh token,Bruno,5,Finalizada,-,Plataforma,15/04/2026 ate 29/04/2026,https://example.com/issues/201,21/04/2026
+PLAT-202 - Role permissions audit log,Carla,5,Aberta,Deploy,Plataforma,15/04/2026 ate 29/04/2026,https://example.com/issues/202,-
+PLAT-203 - [QA] Role permissions matrix,Diego,2,Aberta,Pronto para QA,Plataforma,15/04/2026 ate 29/04/2026,https://example.com/issues/203,-
+PLAT-204 - Organization switcher shortcut,Ana,3,Finalizada,-,Plataforma,15/04/2026 ate 29/04/2026,https://example.com/issues/204,25/04/2026
+PLAT-205 - Rate limit response headers,Bruno,3,Finalizada,-,Plataforma,15/04/2026 ate 29/04/2026,https://example.com/issues/205,27/04/2026
+INT-301 - ERP webhook signature check,Carla,5,Aberta,Em Revisão,Integrações,15/04/2026 ate 29/04/2026,https://example.com/issues/301,-
+INT-302 - [QA] ERP webhook retries,Diego,2,Aberta,A Fazer,Integrações,15/04/2026 ate 29/04/2026,https://example.com/issues/302,-
+INT-303 - OAuth token rotation job,Ana,5,Finalizada,-,Integrações,15/04/2026 ate 29/04/2026,https://example.com/issues/303,26/04/2026
+INT-304 - Partner sandbox credentials page,Bruno,3,Finalizada,-,Integrações,15/04/2026 ate 29/04/2026,https://example.com/issues/304,18/04/2026
+INT-305 - Sync dead-letter queue alert,Carla,3,Aberta,Em Revisão,Integrações,15/04/2026 ate 29/04/2026,https://example.com/issues/305,-
+REP-401 - Monthly billing summary CSV,Diego,3,Finalizada,-,Relatórios,15/04/2026 ate 29/04/2026,https://example.com/issues/401,23/04/2026
+REP-402 - [QA] Monthly billing summary,Ana,2,Finalizada,-,Relatórios,15/04/2026 ate 29/04/2026,https://example.com/issues/402,28/04/2026
+REP-403 - Revenue breakdown by channel,Bruno,5,Aberta,A Fazer,Relatórios,15/04/2026 ate 29/04/2026,https://example.com/issues/403,-
+REP-404 - Scheduled digest email filter,Carla,3,Aberta,Pronto para QA,Relatórios,15/04/2026 ate 29/04/2026,https://example.com/issues/404,-
+REP-405 - Currency formatting locale fix,Diego,2,Finalizada,-,Relatórios,15/04/2026 ate 29/04/2026,https://example.com/issues/405,17/04/2026

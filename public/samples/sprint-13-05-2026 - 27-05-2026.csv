@@ -1,0 +1,27 @@
+title,assignee,estimate,status,board,project,sprints,link,completed_at
+PLAT-203 - [QA] Role permissions matrix,Diego,2,Finalizada,-,Plataforma,15/04/2026 ate 29/04/2026 | 29/04/2026 ate 13/05/2026 | 13/05/2026 ate 27/05/2026,https://example.com/issues/203,16/05/2026
+INT-301 - ERP webhook signature check,Carla,5,Aberta,Em Revisão,Integrações,15/04/2026 ate 29/04/2026 | 29/04/2026 ate 13/05/2026 | 13/05/2026 ate 27/05/2026,https://example.com/issues/301,-
+INT-302 - [QA] ERP webhook retries,Diego,2,Aberta,Pronto para QA,Integrações,15/04/2026 ate 29/04/2026 | 29/04/2026 ate 13/05/2026 | 13/05/2026 ate 27/05/2026,https://example.com/issues/302,-
+REP-403 - Revenue breakdown by channel,Bruno,5,Finalizada,-,Relatórios,15/04/2026 ate 29/04/2026 | 29/04/2026 ate 13/05/2026 | 13/05/2026 ate 27/05/2026,https://example.com/issues/403,18/05/2026
+PAY-107 - [QA] Partial refund ledger,Bruno,2,Finalizada,-,Pagamentos,29/04/2026 ate 13/05/2026 | 13/05/2026 ate 27/05/2026,https://example.com/issues/107,15/05/2026
+PAY-108 - Split payout settlement rules,Ana,5,Aberta,Em Revisão,Pagamentos,29/04/2026 ate 13/05/2026 | 13/05/2026 ate 27/05/2026,https://example.com/issues/108,-
+INT-306 - CRM contact sync batching,Bruno,5,Finalizada,-,Integrações,29/04/2026 ate 13/05/2026 | 13/05/2026 ate 27/05/2026,https://example.com/issues/306,19/05/2026
+REP-406 - Cohort retention table view,Diego,5,Aberta,Deploy,Relatórios,29/04/2026 ate 13/05/2026 | 13/05/2026 ate 27/05/2026,https://example.com/issues/406,-
+REP-409 - Custom date range preset,Carla,3,Finalizada,-,Relatórios,29/04/2026 ate 13/05/2026 | 13/05/2026 ate 27/05/2026,https://example.com/issues/409,17/05/2026
+PAY-110 - Subscription proration engine,Ana,5,Finalizada,-,Pagamentos,13/05/2026 ate 27/05/2026,https://example.com/issues/110,22/05/2026
+PAY-111 - [QA] Subscription proration,Bruno,2,Aberta,Pronto para QA,Pagamentos,13/05/2026 ate 27/05/2026,https://example.com/issues/111,-
+PAY-112 - Automatic dunning email flow,Carla,3,Finalizada,-,Pagamentos,13/05/2026 ate 27/05/2026,https://example.com/issues/112,24/05/2026
+PAY-113 - Tax receipt PDF header update,Diego,2,Finalizada,-,Pagamentos,13/05/2026 ate 27/05/2026,https://example.com/issues/113,20/05/2026
+PLAT-210 - Audit log CSV export,Ana,3,Finalizada,-,Plataforma,13/05/2026 ate 27/05/2026,https://example.com/issues/210,21/05/2026
+PLAT-211 - Workspace seat limit guard,Bruno,3,Finalizada,-,Plataforma,13/05/2026 ate 27/05/2026,https://example.com/issues/211,23/05/2026
+PLAT-212 - [QA] Workspace seat limits,Diego,2,Finalizada,-,Plataforma,13/05/2026 ate 27/05/2026,https://example.com/issues/212,25/05/2026
+PLAT-213 - Two-factor recovery codes,Carla,5,Aberta,A Fazer,Plataforma,13/05/2026 ate 27/05/2026,https://example.com/issues/213,-
+PLAT-214 - Notification preferences sync,Ana,2,Finalizada,-,Plataforma,13/05/2026 ate 27/05/2026,https://example.com/issues/214,26/05/2026
+INT-309 - Slack incident webhook format,Bruno,3,Finalizada,-,Integrações,13/05/2026 ate 27/05/2026,https://example.com/issues/309,20/05/2026
+INT-310 - Billing webhook payload v2,Carla,5,Aberta,Em Revisão,Integrações,13/05/2026 ate 27/05/2026,https://example.com/issues/310,-
+INT-311 - [QA] Billing webhook v2,Diego,2,Aberta,A Fazer,Integrações,13/05/2026 ate 27/05/2026,https://example.com/issues/311,-
+INT-312 - Partner API latency metrics,Ana,3,Finalizada,-,Integrações,13/05/2026 ate 27/05/2026,https://example.com/issues/312,25/05/2026
+REP-410 - Executive KPI weekly digest,Bruno,3,Finalizada,-,Relatórios,13/05/2026 ate 27/05/2026,https://example.com/issues/410,22/05/2026
+REP-411 - [QA] Executive KPI digest,Carla,2,Finalizada,-,Relatórios,13/05/2026 ate 27/05/2026,https://example.com/issues/411,24/05/2026
+REP-412 - Export filter by cost center,Diego,3,Finalizada,-,Relatórios,13/05/2026 ate 27/05/2026,https://example.com/issues/412,26/05/2026
+REP-413 - Saved report shareable link,Ana,2,Finalizada,-,Relatórios,13/05/2026 ate 27/05/2026,https://example.com/issues/413,27/05/2026
