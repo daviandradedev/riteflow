@@ -1,0 +1,75 @@
+import { isWorkspacePayload, mergeWorkspaces } from "@/lib/workspace/merge";
+import { readLocalWorkspace, writeLocalWorkspace } from "@/lib/workspace/local";
+import type { WorkspacePayload } from "@/lib/workspace/types";
+
+export type SyncStatus =
+  | "idle"
+  | "syncing"
+  | "synced"
+  | "local_only"
+  | "unauthorized"
+  | "error";
+
+let debounceTimer: ReturnType<typeof setTimeout> | null = null;
+
+const HTTP_ERROR_STATUS: Record<number, SyncStatus> = {
+  401: "unauthorized",
+  503: "local_only",
+};
+
+function responseErrorStatus(res: Response): SyncStatus | null {
+  if (res.ok) return null;
+  return HTTP_ERROR_STATUS[res.status] ?? "error";
+}
+
+export async function pullAndMergeWorkspace(): Promise<{
+  status: SyncStatus;
+  workspace: WorkspacePayload;
+}> {
+  const local = readLocalWorkspace();
+  const res = await fetch("/api/workspace", { method: "GET", credentials: "include" });
+  const errorStatus = responseErrorStatus(res);
+  if (errorStatus) return { status: errorStatus, workspace: local };
+  const data = (await res.json()) as { workspace: unknown };
+  if (!data.workspace) return { status: "synced", workspace: local };
+  if (!isWorkspacePayload(data.workspace)) return { status: "error", workspace: local };
+  const merged = mergeWorkspaces(local, data.workspace);
+  writeLocalWorkspace(merged, false);
+  return { status: "synced", workspace: merged };
+}
+
+export async function pushWorkspace(workspace = readLocalWorkspace()): Promise<SyncStatus> {
+  const stamped: WorkspacePayload = {
+    ...workspace,
+    updatedAt: new Date().toISOString(),
+  };
+  writeLocalWorkspace(stamped, false);
+  const res = await fetch("/api/workspace", {
+    method: "PUT",
+    credentials: "include",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ workspace: stamped }),
+  });
+  return responseErrorStatus(res) ?? "synced";
+}
+
+export async function syncWorkspace(): Promise<SyncStatus> {
+  const pulled = await pullAndMergeWorkspace();
+  if (pulled.status !== "synced") return pulled.status;
+  return pushWorkspace(pulled.workspace);
+}
+
+export function scheduleWorkspacePush(delayMs = 800) {
+  if (debounceTimer) clearTimeout(debounceTimer);
+  debounceTimer = setTimeout(() => {
+    debounceTimer = null;
+    void pushWorkspace();
+  }, delayMs);
+}
+
+export function cancelScheduledWorkspacePush() {
+  if (debounceTimer) {
+    clearTimeout(debounceTimer);
+    debounceTimer = null;
+  }
+}
